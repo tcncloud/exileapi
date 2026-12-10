@@ -433,6 +433,9 @@ message MessageStatus {
   google.protobuf.Timestamp update_time = 7;
   string org_id = 8;
   map<string, string> metadata = 9;
+  string campaign_sid = 10;
+  // the customer's phone or email
+  string customer_address = 11;
 
   enum Channel {
     CHANNEL_UNSPECIFIED = 0;
@@ -445,6 +448,10 @@ message MessageStatus {
     STATUS_SENT = 1;
     STATUS_DELIVERED = 2;
     STATUS_FAILED = 3;
+    STATUS_OPTED_OUT = 4;
+    STATUS_OPTED_IN = 5;
+    STATUS_HELP = 6;
+    STATUS_INFO = 7;
   }
 }
 
